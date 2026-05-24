@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عرض قائمة روابط</title>
+  <link rel="stylesheet" href="styles5.css"> <!-- ربط ملف CSS -->
+</head>
+<body>
+  <a href="#" id="mainLink">اضغط هنا لعرض الروابط</a>
+  <div id="linksList">
+    <a href="https://link1.com" target="_blank">الرابط الأول</a>
+    <a href="https://link2.com" target="_blank">الرابط الثاني</a>
+    <a href="https://link3.com" target="_blank">الرابط الثالث</a>
+  </div>
+
+  <script>
+    // عند النقر على الرابط الرئيسي
+    document.getElementById('mainLink').addEventListener('click', function(event) {
+      event.preventDefault(); // منع الانتقال إلى صفحة أخرى
+      const linksList = document.getElementById('linksList');
+      // تبديل حالة الإظهار والإخفاء
+      linksList.style.display = linksList.style.display === 'none' ? 'block' : 'none';
+    });
+  </script>
+</body>
+</html>

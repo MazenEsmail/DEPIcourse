@@ -1,0 +1,17 @@
+/* إخفاء القائمة في البداية */
+#linksList {
+    display: none;
+    margin-top: 10px;
+  }
+  
+  /* تنسيق الروابط */
+  #linksList a {
+    display: block;
+    margin: 5px 0;
+    text-decoration: none;
+    color: blue;
+  }
+  
+  #linksList a:hover {
+    color: darkblue;
+  }

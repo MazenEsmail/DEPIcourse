@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    text-decoration: none;
+    list-style: none;
+}
+
+:root {
+    --main-color: #008148;
+    --secound-color: #343A2F;
+}
+::selection{
+    color: white;
+    background-color:var(--main-color);
+}
+
+nav {
+    display: flex;
+    width: 100%;
+    position: fixed;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    z-index: 999;
+    padding: 30px;
+}
+
+.navbar {
+    display: flex;
+}
+
+.navbar a {
+    position: relative;
+    padding: 35px;
+    color: var(--main-color);
+    font-weight: bold;
+    text-transform: capitalize;
+    transform: 1s;
+    justify-content: space-between;
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.navbar a::before {
+    width: 0;
+    left: 0;
+    position: absolute;
+    height: 2px;
+    background-color: var(--secound-color);
+    content: '';
+    bottom: 15px;
+    transition: width 0.5s ease;
+}
+
+.navbar a:hover {
+    color: var(--secound-color);
+    transition: 0.5s;
+
+
+}
+
+.navbar a:hover::before {
+    width: 100%;
+}
+
+header img {
+    width: 80px;
+
+
+}
+
+header i {
+    color: var(--main-color);
+
+}
+
+#menu-icon {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+    color: var(--main-color);
+}
+
+@media(max-width:991px) {
+    .navbar {
+        display: none;
+    }
+    nav{
+        display: flex;
+        flex-direction: row-reverse;
+    }
+    #menu-icon {
+        display: inline-block;
+    }
+ 
+
+    nav .navbar.open {
+        display: block;
+        background-color: white;
+        border-radius: 4px;
+        position: absolute;
+        padding: 20px;
+        left: 0;
+        top: 100px;
+        width: 100%;
+    }
+
+
+    
+    nav .navbar.open a{
+        display: block;
+        margin: 10px;
+        text-align: left;
+    }
+    .navbar a:hover{
+        color:var(--secound-color);
+        transition:0.5s;
+    }
+    .navbar a:hover::before {
+        width: 50%;
+    }    
+}

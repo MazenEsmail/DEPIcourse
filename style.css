@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.Divheader{
+width: 100%;
+height: 15%;
+justify-content: space-around;
+align-items: center;
+display: flex;
+}
+.Linkheader{
+    text-decoration: none;
+    font-size: x-large;
+    color: rgb(238, 111, 6);
+    padding-right: 5%;
+}
+.Divcontanerhome{
+ width: 100%;
+ height: 80%;
+}
+.cart{
+    width: 50%;
+    height: 90%;
+    display: grid;
+    place-items: center;
+
+}
+.imgstyle{
+    width: 90px;
+    height: 90px;
+    border-radius: 15px;
+}
+.Divimage{
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
